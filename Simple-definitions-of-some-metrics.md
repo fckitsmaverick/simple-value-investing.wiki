@@ -1,4 +1,4 @@
-**TTM:** Trailing Twelve Months, it means the twelve past months are taken into consideration.
+TTM:** Trailing Twelve Months, it means the twelve past months are taken into consideration.
 
 **Share Capital** is the amount of money invested in the company by the shareholders.
 
@@ -27,6 +27,8 @@
 [**Days Payable Outstanding:**](https://www.investopedia.com/terms/d/dpo.asp): The average time a company takes to pay his bills. Normally the faster the safer but, taking time to pay bills also means you keep the cash available to invest.
 
 [**Days of Inventory Outstanding:**](https://www.fool.com/the-ascent/small-business/inventory-management/articles/days-inventory-outstanding/) The average time your inventory stays in storage before selling.
+
+[**Graham Number (not the big one):**](https://www.grahamvalue.com/article/using-graham-number-correctly)** The maximum price an investor should pay for a share.
 
 
 
