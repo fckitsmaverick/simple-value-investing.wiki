@@ -20,7 +20,7 @@
 
 **Enterprise Value:** Market Cap + Total Debt - Cash. Alternative to market cap.
 
-**Enterprise Value to Free Cash Flow**: Ratio between the EV and the FCF, the lower the ratio the better in general. It translates the ability of a company to generate FCFl
+**Enterprise Value to Free Cash Flow**: Ratio between the EV and the FCF, the lower the ratio the better in general. It translates the ability of a company to generate FCF.
 
 [**Capital Expenditures To Revenue:**](https://ycharts.com/glossary/terms/capex_to_revenue) It shows how much a company reinvest it's revenue into Capital. A high ratio means the company invest heavily.
 
